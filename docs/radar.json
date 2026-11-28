@@ -1,10 +1,35 @@
 {
-  "generated_at": "2026-11-28T13:33:57Z",
+  "generated_at": "2026-11-28T21:17:38Z",
   "first_sweep": "2026-09-26T18:42:37Z",
-  "last_sweep": "2026-11-28T13:33:57Z",
-  "sweeps": 279,
-  "packages_checked": 10801,
+  "last_sweep": "2026-11-28T21:17:38Z",
+  "sweeps": 280,
+  "packages_checked": 10841,
   "lookalikes": [
+    {
+      "name": "pjmespath",
+      "resembles": "jmespath",
+      "first_seen": "2026-11-28T21:17:38Z"
+    },
+    {
+      "name": "clice",
+      "resembles": "click",
+      "first_seen": "2026-11-28T21:17:38Z"
+    },
+    {
+      "name": "fastaxi",
+      "resembles": "fastapi",
+      "first_seen": "2026-11-28T21:17:38Z"
+    },
+    {
+      "name": "acceelrate",
+      "resembles": "accelerate",
+      "first_seen": "2026-11-28T21:17:38Z"
+    },
+    {
+      "name": "otrch",
+      "resembles": "torch",
+      "first_seen": "2026-11-28T21:17:38Z"
+    },
     {
       "name": "nova-book",
       "resembles": "notebook",
@@ -738,11 +763,6 @@
   ],
   "recent_sweeps": [
     {
-      "at": "2026-11-13T23:51:05Z",
-      "new": 40,
-      "lookalikes": 2
-    },
-    {
       "at": "2026-11-14T06:10:25Z",
       "new": 40,
       "lookalikes": 0
@@ -976,6 +996,11 @@
       "at": "2026-11-28T13:33:57Z",
       "new": 39,
       "lookalikes": 1
+    },
+    {
+      "at": "2026-11-28T21:17:38Z",
+      "new": 40,
+      "lookalikes": 5
     }
   ]
 }

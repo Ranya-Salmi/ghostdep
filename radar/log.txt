@@ -427,3 +427,9 @@ Checked 40 new packages — no typosquats detected.
 === 2026-11-28T04:13:36Z === 40 new of 40 in feed; no lookalikes.
 === 2026-11-28T13:33:57Z === 39 new of 39 in feed; 1 possible lookalike(s):
   nova-book  resembles  notebook
+=== 2026-11-28T21:17:38Z === 40 new of 40 in feed; 5 possible lookalike(s):
+  pjmespath  resembles  jmespath
+  clice  resembles  click
+  fastaxi  resembles  fastapi
+  acceelrate  resembles  accelerate
+  otrch  resembles  torch

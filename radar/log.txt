@@ -433,3 +433,8 @@ Checked 40 new packages — no typosquats detected.
   fastaxi  resembles  fastapi
   acceelrate  resembles  accelerate
   otrch  resembles  torch
+=== 2026-11-29T02:37:01Z === 39 new of 39 in feed; 4 possible lookalike(s):
+  fomltools  resembles  fonttools
+  cover-agent  resembles  coverage
+  hy-coverage  resembles  coverage
+  mangio  resembles  anyio

@@ -440,3 +440,6 @@ Checked 40 new packages — no typosquats detected.
   mangio  resembles  anyio
 === 2026-11-29T10:57:30Z === 40 new of 40 in feed; 1 possible lookalike(s):
   maas-cli  resembles  awscli
+=== 2026-11-29T19:11:08Z === 40 new of 40 in feed; 2 possible lookalike(s):
+  pandaes  resembles  pandas
+  fastpcap  resembles  fastmcp

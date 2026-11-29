@@ -438,3 +438,5 @@ Checked 40 new packages — no typosquats detected.
   cover-agent  resembles  coverage
   hy-coverage  resembles  coverage
   mangio  resembles  anyio
+=== 2026-11-29T10:57:30Z === 40 new of 40 in feed; 1 possible lookalike(s):
+  maas-cli  resembles  awscli

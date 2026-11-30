@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-11-29T19:11:08Z",
+  "generated_at": "2026-11-30T01:18:19Z",
   "first_sweep": "2026-09-26T18:42:37Z",
-  "last_sweep": "2026-11-29T19:11:08Z",
-  "sweeps": 283,
-  "packages_checked": 10960,
+  "last_sweep": "2026-11-30T01:18:19Z",
+  "sweeps": 284,
+  "packages_checked": 10999,
   "lookalikes": [
     {
       "name": "pandaes",
@@ -798,11 +798,6 @@
   ],
   "recent_sweeps": [
     {
-      "at": "2026-11-14T22:56:22Z",
-      "new": 40,
-      "lookalikes": 1
-    },
-    {
       "at": "2026-11-15T02:36:09Z",
       "new": 39,
       "lookalikes": 0
@@ -1036,6 +1031,11 @@
       "at": "2026-11-29T19:11:08Z",
       "new": 40,
       "lookalikes": 2
+    },
+    {
+      "at": "2026-11-30T01:18:19Z",
+      "new": 39,
+      "lookalikes": 0
     }
   ]
 }

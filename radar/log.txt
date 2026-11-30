@@ -444,3 +444,4 @@ Checked 40 new packages — no typosquats detected.
   pandaes  resembles  pandas
   fastpcap  resembles  fastmcp
 === 2026-11-30T01:18:19Z === 39 new of 39 in feed; no lookalikes.
+=== 2026-11-30T10:33:28Z === 39 new of 39 in feed; no lookalikes.

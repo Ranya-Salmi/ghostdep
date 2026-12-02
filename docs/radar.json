@@ -1,10 +1,15 @@
 {
-  "generated_at": "2026-12-01T12:11:04Z",
+  "generated_at": "2026-12-02T10:46:41Z",
   "first_sweep": "2026-09-26T18:42:37Z",
-  "last_sweep": "2026-12-01T12:11:04Z",
-  "sweeps": 287,
-  "packages_checked": 11117,
+  "last_sweep": "2026-12-02T10:46:41Z",
+  "sweeps": 288,
+  "packages_checked": 11156,
   "lookalikes": [
+    {
+      "name": "jingra",
+      "resembles": "jira",
+      "first_seen": "2026-12-02T10:46:41Z"
+    },
     {
       "name": "pandaes",
       "resembles": "pandas",
@@ -798,11 +803,6 @@
   ],
   "recent_sweeps": [
     {
-      "at": "2026-11-15T21:43:32Z",
-      "new": 39,
-      "lookalikes": 1
-    },
-    {
       "at": "2026-11-16T01:57:20Z",
       "new": 40,
       "lookalikes": 0
@@ -1036,6 +1036,11 @@
       "at": "2026-12-01T12:11:04Z",
       "new": 40,
       "lookalikes": 0
+    },
+    {
+      "at": "2026-12-02T10:46:41Z",
+      "new": 39,
+      "lookalikes": 1
     }
   ]
 }

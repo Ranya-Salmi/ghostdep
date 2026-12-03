@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-02T10:46:41Z",
+  "generated_at": "2026-12-03T13:18:19Z",
   "first_sweep": "2026-09-26T18:42:37Z",
-  "last_sweep": "2026-12-02T10:46:41Z",
-  "sweeps": 288,
-  "packages_checked": 11156,
+  "last_sweep": "2026-12-03T13:18:19Z",
+  "sweeps": 289,
+  "packages_checked": 11196,
   "lookalikes": [
     {
       "name": "jingra",
@@ -803,11 +803,6 @@
   ],
   "recent_sweeps": [
     {
-      "at": "2026-11-16T01:57:20Z",
-      "new": 40,
-      "lookalikes": 0
-    },
-    {
       "at": "2026-11-16T09:31:40Z",
       "new": 40,
       "lookalikes": 0
@@ -1041,6 +1036,11 @@
       "at": "2026-12-02T10:46:41Z",
       "new": 39,
       "lookalikes": 1
+    },
+    {
+      "at": "2026-12-03T13:18:19Z",
+      "new": 40,
+      "lookalikes": 0
     }
   ]
 }

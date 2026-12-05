@@ -1,10 +1,15 @@
 {
-  "generated_at": "2026-12-05T16:34:36Z",
+  "generated_at": "2026-12-05T22:49:46Z",
   "first_sweep": "2026-09-26T18:42:37Z",
-  "last_sweep": "2026-12-05T16:34:36Z",
-  "sweeps": 294,
-  "packages_checked": 11395,
+  "last_sweep": "2026-12-05T22:49:46Z",
+  "sweeps": 295,
+  "packages_checked": 11434,
   "lookalikes": [
+    {
+      "name": "json-repair-rs",
+      "resembles": "json-repair",
+      "first_seen": "2026-12-05T22:49:46Z"
+    },
     {
       "name": "twdata",
       "resembles": "tzdata",
@@ -813,11 +818,6 @@
   ],
   "recent_sweeps": [
     {
-      "at": "2026-11-18T02:51:43Z",
-      "new": 40,
-      "lookalikes": 1
-    },
-    {
       "at": "2026-11-18T11:30:48Z",
       "new": 40,
       "lookalikes": 0
@@ -1050,6 +1050,11 @@
     {
       "at": "2026-12-05T16:34:36Z",
       "new": 40,
+      "lookalikes": 1
+    },
+    {
+      "at": "2026-12-05T22:49:46Z",
+      "new": 39,
       "lookalikes": 1
     }
   ]

@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-05T00:09:51Z",
+  "generated_at": "2026-12-05T07:36:22Z",
   "first_sweep": "2026-09-26T18:42:37Z",
-  "last_sweep": "2026-12-05T00:09:51Z",
-  "sweeps": 292,
-  "packages_checked": 11315,
+  "last_sweep": "2026-12-05T07:36:22Z",
+  "sweeps": 293,
+  "packages_checked": 11355,
   "lookalikes": [
     {
       "name": "cellrl",
@@ -808,11 +808,6 @@
   ],
   "recent_sweeps": [
     {
-      "at": "2026-11-17T11:43:41Z",
-      "new": 39,
-      "lookalikes": 0
-    },
-    {
       "at": "2026-11-17T20:48:49Z",
       "new": 38,
       "lookalikes": 0
@@ -1046,6 +1041,11 @@
       "at": "2026-12-05T00:09:51Z",
       "new": 40,
       "lookalikes": 1
+    },
+    {
+      "at": "2026-12-05T07:36:22Z",
+      "new": 40,
+      "lookalikes": 0
     }
   ]
 }

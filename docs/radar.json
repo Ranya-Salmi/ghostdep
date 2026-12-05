@@ -1,10 +1,15 @@
 {
-  "generated_at": "2026-12-05T07:36:22Z",
+  "generated_at": "2026-12-05T16:34:36Z",
   "first_sweep": "2026-09-26T18:42:37Z",
-  "last_sweep": "2026-12-05T07:36:22Z",
-  "sweeps": 293,
-  "packages_checked": 11355,
+  "last_sweep": "2026-12-05T16:34:36Z",
+  "sweeps": 294,
+  "packages_checked": 11395,
   "lookalikes": [
+    {
+      "name": "twdata",
+      "resembles": "tzdata",
+      "first_seen": "2026-12-05T16:34:36Z"
+    },
     {
       "name": "cellrl",
       "resembles": "celery",
@@ -808,11 +813,6 @@
   ],
   "recent_sweeps": [
     {
-      "at": "2026-11-17T20:48:49Z",
-      "new": 38,
-      "lookalikes": 0
-    },
-    {
       "at": "2026-11-18T02:51:43Z",
       "new": 40,
       "lookalikes": 1
@@ -1046,6 +1046,11 @@
       "at": "2026-12-05T07:36:22Z",
       "new": 40,
       "lookalikes": 0
+    },
+    {
+      "at": "2026-12-05T16:34:36Z",
+      "new": 40,
+      "lookalikes": 1
     }
   ]
 }

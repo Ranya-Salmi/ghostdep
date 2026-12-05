@@ -455,3 +455,5 @@ Checked 40 new packages — no typosquats detected.
 === 2026-12-05T00:09:51Z === 40 new of 40 in feed; 1 possible lookalike(s):
   cellrl  resembles  celery
 === 2026-12-05T07:36:22Z === 40 new of 40 in feed; no lookalikes.
+=== 2026-12-05T16:34:36Z === 40 new of 40 in feed; 1 possible lookalike(s):
+  twdata  resembles  tzdata

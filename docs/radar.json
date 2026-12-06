@@ -1,10 +1,20 @@
 {
-  "generated_at": "2026-12-05T22:49:46Z",
+  "generated_at": "2026-12-06T03:53:28Z",
   "first_sweep": "2026-09-26T18:42:37Z",
-  "last_sweep": "2026-12-05T22:49:46Z",
-  "sweeps": 295,
-  "packages_checked": 11434,
+  "last_sweep": "2026-12-06T03:53:28Z",
+  "sweeps": 296,
+  "packages_checked": 11474,
   "lookalikes": [
+    {
+      "name": "sofars",
+      "resembles": "polars",
+      "first_seen": "2026-12-06T03:53:28Z"
+    },
+    {
+      "name": "pytest-mdlit",
+      "resembles": "pytest-split",
+      "first_seen": "2026-12-06T03:53:28Z"
+    },
     {
       "name": "json-repair-rs",
       "resembles": "json-repair",
@@ -818,11 +828,6 @@
   ],
   "recent_sweeps": [
     {
-      "at": "2026-11-18T11:30:48Z",
-      "new": 40,
-      "lookalikes": 0
-    },
-    {
       "at": "2026-11-18T19:33:41Z",
       "new": 39,
       "lookalikes": 0
@@ -1056,6 +1061,11 @@
       "at": "2026-12-05T22:49:46Z",
       "new": 39,
       "lookalikes": 1
+    },
+    {
+      "at": "2026-12-06T03:53:28Z",
+      "new": 40,
+      "lookalikes": 2
     }
   ]
 }

@@ -459,3 +459,6 @@ Checked 40 new packages — no typosquats detected.
   twdata  resembles  tzdata
 === 2026-12-05T22:49:46Z === 39 new of 39 in feed; 1 possible lookalike(s):
   json-repair-rs  resembles  json-repair
+=== 2026-12-06T03:53:28Z === 40 new of 40 in feed; 2 possible lookalike(s):
+  sofars  resembles  polars
+  pytest-mdlit  resembles  pytest-split

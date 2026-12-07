@@ -465,3 +465,5 @@ Checked 40 new packages — no typosquats detected.
 === 2026-12-06T13:19:17Z === 40 new of 40 in feed; no lookalikes.
 === 2026-12-06T21:29:01Z === 39 new of 39 in feed; 1 possible lookalike(s):
   zsort  resembles  isort
+=== 2026-12-07T02:52:18Z === 40 new of 40 in feed; 1 possible lookalike(s):
+  facenn  resembles  face

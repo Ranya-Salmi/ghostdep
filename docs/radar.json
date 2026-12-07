@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-07T02:52:18Z",
+  "generated_at": "2026-12-07T13:07:31Z",
   "first_sweep": "2026-09-26T18:42:37Z",
-  "last_sweep": "2026-12-07T02:52:18Z",
-  "sweeps": 299,
-  "packages_checked": 11593,
+  "last_sweep": "2026-12-07T13:07:31Z",
+  "sweeps": 300,
+  "packages_checked": 11633,
   "lookalikes": [
     {
       "name": "facenn",
@@ -838,11 +838,6 @@
   ],
   "recent_sweeps": [
     {
-      "at": "2026-11-19T18:38:35Z",
-      "new": 39,
-      "lookalikes": 1
-    },
-    {
       "at": "2026-11-20T00:54:45Z",
       "new": 40,
       "lookalikes": 1
@@ -1076,6 +1071,11 @@
       "at": "2026-12-07T02:52:18Z",
       "new": 40,
       "lookalikes": 1
+    },
+    {
+      "at": "2026-12-07T13:07:31Z",
+      "new": 40,
+      "lookalikes": 0
     }
   ]
 }

@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-10T03:38:50Z",
+  "generated_at": "2026-12-10T18:53:49Z",
   "first_sweep": "2026-09-26T18:42:37Z",
-  "last_sweep": "2026-12-10T03:38:50Z",
-  "sweeps": 305,
-  "packages_checked": 11828,
+  "last_sweep": "2026-12-10T18:53:49Z",
+  "sweeps": 306,
+  "packages_checked": 11868,
   "lookalikes": [
     {
       "name": "navier",
@@ -843,11 +843,6 @@
   ],
   "recent_sweeps": [
     {
-      "at": "2026-11-21T12:58:58Z",
-      "new": 40,
-      "lookalikes": 0
-    },
-    {
       "at": "2026-11-21T20:03:24Z",
       "new": 38,
       "lookalikes": 1
@@ -1079,6 +1074,11 @@
     },
     {
       "at": "2026-12-10T03:38:50Z",
+      "new": 40,
+      "lookalikes": 0
+    },
+    {
+      "at": "2026-12-10T18:53:49Z",
       "new": 40,
       "lookalikes": 0
     }

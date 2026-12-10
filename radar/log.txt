@@ -474,3 +474,4 @@ Checked 40 new packages — no typosquats detected.
   navier  resembles  envier
 === 2026-12-09T12:40:20Z === 38 new of 38 in feed; no lookalikes.
 === 2026-12-10T03:38:50Z === 40 new of 40 in feed; no lookalikes.
+=== 2026-12-10T18:53:49Z === 40 new of 40 in feed; no lookalikes.

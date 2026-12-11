@@ -1,10 +1,20 @@
 {
-  "generated_at": "2026-12-10T18:53:49Z",
+  "generated_at": "2026-12-11T09:41:42Z",
   "first_sweep": "2026-09-26T18:42:37Z",
-  "last_sweep": "2026-12-10T18:53:49Z",
-  "sweeps": 306,
-  "packages_checked": 11868,
+  "last_sweep": "2026-12-11T09:41:42Z",
+  "sweeps": 307,
+  "packages_checked": 11903,
   "lookalikes": [
+    {
+      "name": "prflow",
+      "resembles": "pillow",
+      "first_seen": "2026-12-11T09:41:42Z"
+    },
+    {
+      "name": "holidays-py",
+      "resembles": "holidays",
+      "first_seen": "2026-12-11T09:41:42Z"
+    },
     {
       "name": "navier",
       "resembles": "envier",
@@ -843,11 +853,6 @@
   ],
   "recent_sweeps": [
     {
-      "at": "2026-11-21T20:03:24Z",
-      "new": 38,
-      "lookalikes": 1
-    },
-    {
       "at": "2026-11-22T00:18:24Z",
       "new": 40,
       "lookalikes": 1
@@ -1081,6 +1086,11 @@
       "at": "2026-12-10T18:53:49Z",
       "new": 40,
       "lookalikes": 0
+    },
+    {
+      "at": "2026-12-11T09:41:42Z",
+      "new": 35,
+      "lookalikes": 2
     }
   ]
 }

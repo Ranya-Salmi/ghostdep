@@ -479,3 +479,4 @@ Checked 40 new packages — no typosquats detected.
   prflow  resembles  pillow
   holidays-py  resembles  holidays
 === 2026-12-12T02:51:11Z === 37 new of 37 in feed; no lookalikes.
+=== 2026-12-12T17:59:26Z === 40 new of 40 in feed; no lookalikes.

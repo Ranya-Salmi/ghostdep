@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-15T07:56:49Z",
+  "generated_at": "2026-12-16T03:40:59Z",
   "first_sweep": "2026-09-26T18:42:37Z",
-  "last_sweep": "2026-12-15T07:56:49Z",
-  "sweeps": 313,
-  "packages_checked": 12135,
+  "last_sweep": "2026-12-16T03:40:59Z",
+  "sweeps": 314,
+  "packages_checked": 12175,
   "lookalikes": [
     {
       "name": "ovutils",
@@ -858,11 +858,6 @@
   ],
   "recent_sweeps": [
     {
-      "at": "2026-11-23T22:13:15Z",
-      "new": 39,
-      "lookalikes": 0
-    },
-    {
       "at": "2026-11-24T06:02:03Z",
       "new": 40,
       "lookalikes": 0
@@ -1095,6 +1090,11 @@
     {
       "at": "2026-12-15T07:56:49Z",
       "new": 38,
+      "lookalikes": 0
+    },
+    {
+      "at": "2026-12-16T03:40:59Z",
+      "new": 40,
       "lookalikes": 0
     }
   ]

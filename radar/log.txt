@@ -493,3 +493,5 @@ Checked 40 new packages — no typosquats detected.
   finopt  resembles  einops
 === 2026-12-17T16:03:03Z === 39 new of 39 in feed; no lookalikes.
 === 2026-12-17T20:31:26Z === 39 new of 39 in feed; no lookalikes.
+=== 2026-12-17T23:51:41Z === 38 new of 38 in feed; 1 possible lookalike(s):
+  execit  resembles  execnet

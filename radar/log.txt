@@ -495,3 +495,6 @@ Checked 40 new packages — no typosquats detected.
 === 2026-12-17T20:31:26Z === 39 new of 39 in feed; no lookalikes.
 === 2026-12-17T23:51:41Z === 38 new of 38 in feed; 1 possible lookalike(s):
   execit  resembles  execnet
+=== 2026-12-18T05:08:57Z === 39 new of 39 in feed; 2 possible lookalike(s):
+  q-local  resembles  tzlocal
+  pqaudit  resembles  pip-audit

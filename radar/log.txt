@@ -500,3 +500,6 @@ Checked 40 new packages — no typosquats detected.
   pqaudit  resembles  pip-audit
 === 2026-12-18T11:13:59Z === 39 new of 39 in feed; 1 possible lookalike(s):
   tfmkit  resembles  tomlkit
+=== 2026-12-18T16:54:42Z === 39 new of 39 in feed; 2 possible lookalike(s):
+  qmolkit  resembles  tomlkit
+  fastsw  resembles  fastar

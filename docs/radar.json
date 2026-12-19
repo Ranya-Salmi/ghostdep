@@ -1,10 +1,20 @@
 {
-  "generated_at": "2026-12-19T19:46:52Z",
+  "generated_at": "2026-12-19T22:58:03Z",
   "first_sweep": "2026-09-26T18:42:37Z",
-  "last_sweep": "2026-12-19T19:46:52Z",
-  "sweeps": 330,
-  "packages_checked": 12801,
+  "last_sweep": "2026-12-19T22:58:03Z",
+  "sweeps": 331,
+  "packages_checked": 12839,
   "lookalikes": [
+    {
+      "name": "openatm",
+      "resembles": "openai",
+      "first_seen": "2026-12-19T22:58:03Z"
+    },
+    {
+      "name": "vasl-lib",
+      "resembles": "passlib",
+      "first_seen": "2026-12-19T22:58:03Z"
+    },
     {
       "name": "pyspirv",
       "resembles": "pyspark",
@@ -903,11 +913,6 @@
   ],
   "recent_sweeps": [
     {
-      "at": "2026-11-29T19:11:08Z",
-      "new": 40,
-      "lookalikes": 2
-    },
-    {
       "at": "2026-11-30T01:18:19Z",
       "new": 39,
       "lookalikes": 0
@@ -1141,6 +1146,11 @@
       "at": "2026-12-19T19:46:52Z",
       "new": 40,
       "lookalikes": 0
+    },
+    {
+      "at": "2026-12-19T22:58:03Z",
+      "new": 38,
+      "lookalikes": 2
     }
   ]
 }

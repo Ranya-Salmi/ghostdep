@@ -511,3 +511,6 @@ Checked 40 new packages — no typosquats detected.
   pyspirv  resembles  pyspark
   snb-client  resembles  nbclient
 === 2026-12-19T19:46:52Z === 40 new of 40 in feed; no lookalikes.
+=== 2026-12-19T22:58:03Z === 38 new of 38 in feed; 2 possible lookalike(s):
+  openatm  resembles  openai
+  vasl-lib  resembles  passlib

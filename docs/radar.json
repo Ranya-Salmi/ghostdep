@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-19T05:42:36Z",
+  "generated_at": "2026-12-19T11:00:05Z",
   "first_sweep": "2026-09-26T18:42:37Z",
-  "last_sweep": "2026-12-19T05:42:36Z",
-  "sweeps": 327,
-  "packages_checked": 12684,
+  "last_sweep": "2026-12-19T11:00:05Z",
+  "sweeps": 328,
+  "packages_checked": 12723,
   "lookalikes": [
     {
       "name": "qmolkit",
@@ -893,11 +893,6 @@
   ],
   "recent_sweeps": [
     {
-      "at": "2026-11-28T21:17:38Z",
-      "new": 40,
-      "lookalikes": 5
-    },
-    {
       "at": "2026-11-29T02:37:01Z",
       "new": 39,
       "lookalikes": 4
@@ -1130,6 +1125,11 @@
     {
       "at": "2026-12-19T05:42:36Z",
       "new": 40,
+      "lookalikes": 0
+    },
+    {
+      "at": "2026-12-19T11:00:05Z",
+      "new": 39,
       "lookalikes": 0
     }
   ]

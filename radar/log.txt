@@ -516,3 +516,7 @@ Checked 40 new packages — no typosquats detected.
   vasl-lib  resembles  passlib
 === 2026-12-20T01:51:25Z === 40 new of 40 in feed; no lookalikes.
 === 2026-12-20T07:58:15Z === 40 new of 40 in feed; no lookalikes.
+=== 2026-12-20T14:25:23Z === 40 new of 40 in feed; 3 possible lookalike(s):
+  pypdg  resembles  pypdf
+  dsmlang  resembles  sglang
+  jcomem  resembles  comm

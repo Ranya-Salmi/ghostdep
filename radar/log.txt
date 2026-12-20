@@ -520,3 +520,5 @@ Checked 40 new packages — no typosquats detected.
   pypdg  resembles  pypdf
   dsmlang  resembles  sglang
   jcomem  resembles  comm
+=== 2026-12-20T18:48:36Z === 40 new of 40 in feed; 1 possible lookalike(s):
+  mycelr  resembles  cycler

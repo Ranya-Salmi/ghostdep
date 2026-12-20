@@ -1,10 +1,15 @@
 {
-  "generated_at": "2026-12-20T14:25:23Z",
+  "generated_at": "2026-12-20T18:48:36Z",
   "first_sweep": "2026-09-26T18:42:37Z",
-  "last_sweep": "2026-12-20T14:25:23Z",
-  "sweeps": 334,
-  "packages_checked": 12959,
+  "last_sweep": "2026-12-20T18:48:36Z",
+  "sweeps": 335,
+  "packages_checked": 12999,
   "lookalikes": [
+    {
+      "name": "mycelr",
+      "resembles": "cycler",
+      "first_seen": "2026-12-20T18:48:36Z"
+    },
     {
       "name": "pypdg",
       "resembles": "pypdf",
@@ -928,11 +933,6 @@
   ],
   "recent_sweeps": [
     {
-      "at": "2026-12-01T12:11:04Z",
-      "new": 40,
-      "lookalikes": 0
-    },
-    {
       "at": "2026-12-02T10:46:41Z",
       "new": 39,
       "lookalikes": 1
@@ -1166,6 +1166,11 @@
       "at": "2026-12-20T14:25:23Z",
       "new": 40,
       "lookalikes": 3
+    },
+    {
+      "at": "2026-12-20T18:48:36Z",
+      "new": 40,
+      "lookalikes": 1
     }
   ]
 }

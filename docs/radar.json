@@ -1,10 +1,20 @@
 {
-  "generated_at": "2026-12-20T22:18:21Z",
+  "generated_at": "2026-12-21T01:32:03Z",
   "first_sweep": "2026-09-26T18:42:37Z",
-  "last_sweep": "2026-12-20T22:18:21Z",
-  "sweeps": 336,
-  "packages_checked": 13039,
+  "last_sweep": "2026-12-21T01:32:03Z",
+  "sweeps": 337,
+  "packages_checked": 13079,
   "lookalikes": [
+    {
+      "name": "greenlie",
+      "resembles": "greenlet",
+      "first_seen": "2026-12-21T01:32:03Z"
+    },
+    {
+      "name": "vidtune",
+      "resembles": "mistune",
+      "first_seen": "2026-12-21T01:32:03Z"
+    },
     {
       "name": "mycelr",
       "resembles": "cycler",
@@ -933,11 +943,6 @@
   ],
   "recent_sweeps": [
     {
-      "at": "2026-12-03T13:18:19Z",
-      "new": 40,
-      "lookalikes": 0
-    },
-    {
       "at": "2026-12-04T08:22:47Z",
       "new": 40,
       "lookalikes": 0
@@ -1171,6 +1176,11 @@
       "at": "2026-12-20T22:18:21Z",
       "new": 40,
       "lookalikes": 0
+    },
+    {
+      "at": "2026-12-21T01:32:03Z",
+      "new": 40,
+      "lookalikes": 2
     }
   ]
 }

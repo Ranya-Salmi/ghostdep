@@ -523,3 +523,6 @@ Checked 40 new packages — no typosquats detected.
 === 2026-12-20T18:48:36Z === 40 new of 40 in feed; 1 possible lookalike(s):
   mycelr  resembles  cycler
 === 2026-12-20T22:18:21Z === 40 new of 40 in feed; no lookalikes.
+=== 2026-12-21T01:32:03Z === 40 new of 40 in feed; 2 possible lookalike(s):
+  greenlie  resembles  greenlet
+  vidtune  resembles  mistune

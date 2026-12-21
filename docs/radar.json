@@ -1,10 +1,15 @@
 {
-  "generated_at": "2026-12-21T07:51:31Z",
+  "generated_at": "2026-12-21T17:51:22Z",
   "first_sweep": "2026-09-26T18:42:37Z",
-  "last_sweep": "2026-12-21T07:51:31Z",
-  "sweeps": 338,
-  "packages_checked": 13118,
+  "last_sweep": "2026-12-21T17:51:22Z",
+  "sweeps": 339,
+  "packages_checked": 13158,
   "lookalikes": [
+    {
+      "name": "rani-diff",
+      "resembles": "unidiff",
+      "first_seen": "2026-12-21T17:51:22Z"
+    },
     {
       "name": "greenlie",
       "resembles": "greenlet",
@@ -943,11 +948,6 @@
   ],
   "recent_sweeps": [
     {
-      "at": "2026-12-04T17:24:13Z",
-      "new": 39,
-      "lookalikes": 0
-    },
-    {
       "at": "2026-12-05T00:09:51Z",
       "new": 40,
       "lookalikes": 1
@@ -1181,6 +1181,11 @@
       "at": "2026-12-21T07:51:31Z",
       "new": 39,
       "lookalikes": 0
+    },
+    {
+      "at": "2026-12-21T17:51:22Z",
+      "new": 40,
+      "lookalikes": 1
     }
   ]
 }

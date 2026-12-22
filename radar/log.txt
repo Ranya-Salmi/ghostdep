@@ -532,3 +532,5 @@ Checked 40 new packages — no typosquats detected.
 === 2026-12-22T00:26:30Z === 39 new of 39 in feed; no lookalikes.
 === 2026-12-22T07:00:20Z === 38 new of 38 in feed; 1 possible lookalike(s):
   ndtorch  resembles  torch
+=== 2026-12-22T14:56:33Z === 38 new of 38 in feed; 1 possible lookalike(s):
+  undiff  resembles  unidiff

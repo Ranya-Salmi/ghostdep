@@ -1,10 +1,15 @@
 {
-  "generated_at": "2026-12-22T14:56:33Z",
+  "generated_at": "2026-12-22T20:49:19Z",
   "first_sweep": "2026-09-26T18:42:37Z",
-  "last_sweep": "2026-12-22T14:56:33Z",
-  "sweeps": 342,
-  "packages_checked": 13273,
+  "last_sweep": "2026-12-22T20:49:19Z",
+  "sweeps": 343,
+  "packages_checked": 13312,
   "lookalikes": [
+    {
+      "name": "rich-rs",
+      "resembles": "rich-rst",
+      "first_seen": "2026-12-22T20:49:19Z"
+    },
     {
       "name": "undiff",
       "resembles": "unidiff",
@@ -958,11 +963,6 @@
   ],
   "recent_sweeps": [
     {
-      "at": "2026-12-05T22:49:46Z",
-      "new": 39,
-      "lookalikes": 1
-    },
-    {
       "at": "2026-12-06T03:53:28Z",
       "new": 40,
       "lookalikes": 2
@@ -1195,6 +1195,11 @@
     {
       "at": "2026-12-22T14:56:33Z",
       "new": 38,
+      "lookalikes": 1
+    },
+    {
+      "at": "2026-12-22T20:49:19Z",
+      "new": 39,
       "lookalikes": 1
     }
   ]

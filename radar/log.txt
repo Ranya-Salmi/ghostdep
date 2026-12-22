@@ -530,3 +530,5 @@ Checked 40 new packages — no typosquats detected.
 === 2026-12-21T17:51:22Z === 40 new of 40 in feed; 1 possible lookalike(s):
   rani-diff  resembles  unidiff
 === 2026-12-22T00:26:30Z === 39 new of 39 in feed; no lookalikes.
+=== 2026-12-22T07:00:20Z === 38 new of 38 in feed; 1 possible lookalike(s):
+  ndtorch  resembles  torch

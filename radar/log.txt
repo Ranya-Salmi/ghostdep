@@ -540,3 +540,4 @@ Checked 40 new packages — no typosquats detected.
   sparko  resembles  parso
 === 2026-12-23T07:49:16Z === 40 new of 40 in feed; no lookalikes.
 === 2026-12-23T15:44:45Z === 40 new of 40 in feed; no lookalikes.
+=== 2026-12-23T21:17:02Z === 38 new of 38 in feed; no lookalikes.

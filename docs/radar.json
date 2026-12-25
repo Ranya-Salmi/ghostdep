@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-25T01:45:42Z",
+  "generated_at": "2026-12-25T08:55:45Z",
   "first_sweep": "2026-09-26T18:42:37Z",
-  "last_sweep": "2026-12-25T01:45:42Z",
-  "sweeps": 352,
-  "packages_checked": 13668,
+  "last_sweep": "2026-12-25T08:55:45Z",
+  "sweeps": 353,
+  "packages_checked": 13708,
   "lookalikes": [
     {
       "name": "sparko",
@@ -968,11 +968,6 @@
   ],
   "recent_sweeps": [
     {
-      "at": "2026-12-10T03:38:50Z",
-      "new": 40,
-      "lookalikes": 0
-    },
-    {
       "at": "2026-12-10T18:53:49Z",
       "new": 40,
       "lookalikes": 0
@@ -1204,6 +1199,11 @@
     },
     {
       "at": "2026-12-25T01:45:42Z",
+      "new": 40,
+      "lookalikes": 0
+    },
+    {
+      "at": "2026-12-25T08:55:45Z",
       "new": 40,
       "lookalikes": 0
     }

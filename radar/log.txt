@@ -550,3 +550,6 @@ Checked 40 new packages — no typosquats detected.
 === 2026-12-25T16:30:11Z === 38 new of 38 in feed; no lookalikes.
 === 2026-12-25T21:34:56Z === 40 new of 40 in feed; 1 possible lookalike(s):
   fvlang  resembles  sglang
+=== 2026-12-26T01:43:39Z === 40 new of 40 in feed; 2 possible lookalike(s):
+  plugsay  resembles  pluggy
+  polycparser  resembles  pycparser

@@ -1,10 +1,15 @@
 {
-  "generated_at": "2026-12-26T15:15:17Z",
+  "generated_at": "2026-12-26T19:41:10Z",
   "first_sweep": "2026-09-26T18:42:37Z",
-  "last_sweep": "2026-12-26T15:15:17Z",
-  "sweeps": 358,
-  "packages_checked": 13906,
+  "last_sweep": "2026-12-26T19:41:10Z",
+  "sweeps": 359,
+  "packages_checked": 13946,
   "lookalikes": [
+    {
+      "name": "reportl",
+      "resembles": "reportlab",
+      "first_seen": "2026-12-26T19:41:10Z"
+    },
     {
       "name": "dpspec",
       "resembles": "fsspec",
@@ -993,11 +998,6 @@
   ],
   "recent_sweeps": [
     {
-      "at": "2026-12-13T23:06:07Z",
-      "new": 38,
-      "lookalikes": 0
-    },
-    {
       "at": "2026-12-14T10:40:12Z",
       "new": 39,
       "lookalikes": 0
@@ -1231,6 +1231,11 @@
       "at": "2026-12-26T15:15:17Z",
       "new": 40,
       "lookalikes": 2
+    },
+    {
+      "at": "2026-12-26T19:41:10Z",
+      "new": 40,
+      "lookalikes": 1
     }
   ]
 }

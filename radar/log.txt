@@ -565,3 +565,5 @@ Checked 40 new packages — no typosquats detected.
 === 2026-12-27T16:36:28Z === 39 new of 39 in feed; 2 possible lookalike(s):
   sharkly  resembles  shapely
   bucker  resembles  docker
+=== 2026-12-27T20:58:50Z === 40 new of 40 in feed; 1 possible lookalike(s):
+  xlgrid  resembles  xlrd

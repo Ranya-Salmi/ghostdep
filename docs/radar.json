@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-27T02:29:43Z",
+  "generated_at": "2026-12-27T09:24:27Z",
   "first_sweep": "2026-09-26T18:42:37Z",
-  "last_sweep": "2026-12-27T02:29:43Z",
-  "sweeps": 361,
-  "packages_checked": 14026,
+  "last_sweep": "2026-12-27T09:24:27Z",
+  "sweeps": 362,
+  "packages_checked": 14066,
   "lookalikes": [
     {
       "name": "reportl",
@@ -998,11 +998,6 @@
   ],
   "recent_sweeps": [
     {
-      "at": "2026-12-16T03:40:59Z",
-      "new": 40,
-      "lookalikes": 0
-    },
-    {
       "at": "2026-12-16T14:51:56Z",
       "new": 40,
       "lookalikes": 0
@@ -1234,6 +1229,11 @@
     },
     {
       "at": "2026-12-27T02:29:43Z",
+      "new": 40,
+      "lookalikes": 0
+    },
+    {
+      "at": "2026-12-27T09:24:27Z",
       "new": 40,
       "lookalikes": 0
     }

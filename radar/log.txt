@@ -568,3 +568,5 @@ Checked 40 new packages — no typosquats detected.
 === 2026-12-27T20:58:50Z === 40 new of 40 in feed; 1 possible lookalike(s):
   xlgrid  resembles  xlrd
 === 2026-12-28T00:57:54Z === 40 new of 40 in feed; no lookalikes.
+=== 2026-12-28T07:59:34Z === 40 new of 40 in feed; 1 possible lookalike(s):
+  d8lang  resembles  sglang

@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-28T07:59:34Z",
+  "generated_at": "2026-12-28T18:56:02Z",
   "first_sweep": "2026-09-26T18:42:37Z",
-  "last_sweep": "2026-12-28T07:59:34Z",
-  "sweeps": 366,
-  "packages_checked": 14225,
+  "last_sweep": "2026-12-28T18:56:02Z",
+  "sweeps": 367,
+  "packages_checked": 14264,
   "lookalikes": [
     {
       "name": "d8lang",
@@ -1018,11 +1018,6 @@
   ],
   "recent_sweeps": [
     {
-      "at": "2026-12-17T16:03:03Z",
-      "new": 39,
-      "lookalikes": 0
-    },
-    {
       "at": "2026-12-17T20:31:26Z",
       "new": 39,
       "lookalikes": 0
@@ -1256,6 +1251,11 @@
       "at": "2026-12-28T07:59:34Z",
       "new": 40,
       "lookalikes": 1
+    },
+    {
+      "at": "2026-12-28T18:56:02Z",
+      "new": 39,
+      "lookalikes": 0
     }
   ]
 }

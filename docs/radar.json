@@ -1,10 +1,15 @@
 {
-  "generated_at": "2026-12-28T18:56:02Z",
+  "generated_at": "2026-12-29T02:20:52Z",
   "first_sweep": "2026-09-26T18:42:37Z",
-  "last_sweep": "2026-12-28T18:56:02Z",
-  "sweeps": 367,
-  "packages_checked": 14264,
+  "last_sweep": "2026-12-29T02:20:52Z",
+  "sweeps": 368,
+  "packages_checked": 14303,
   "lookalikes": [
+    {
+      "name": "mandgrid",
+      "resembles": "sendgrid",
+      "first_seen": "2026-12-29T02:20:52Z"
+    },
     {
       "name": "d8lang",
       "resembles": "sglang",
@@ -1018,11 +1023,6 @@
   ],
   "recent_sweeps": [
     {
-      "at": "2026-12-17T20:31:26Z",
-      "new": 39,
-      "lookalikes": 0
-    },
-    {
       "at": "2026-12-17T23:51:41Z",
       "new": 38,
       "lookalikes": 1
@@ -1256,6 +1256,11 @@
       "at": "2026-12-28T18:56:02Z",
       "new": 39,
       "lookalikes": 0
+    },
+    {
+      "at": "2026-12-29T02:20:52Z",
+      "new": 39,
+      "lookalikes": 1
     }
   ]
 }

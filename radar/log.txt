@@ -575,3 +575,5 @@ Checked 40 new packages — no typosquats detected.
   mandgrid  resembles  sendgrid
 === 2026-12-29T09:58:51Z === 39 new of 39 in feed; no lookalikes.
 === 2026-12-29T17:55:41Z === 39 new of 39 in feed; no lookalikes.
+=== 2026-12-29T23:29:16Z === 40 new of 40 in feed; 1 possible lookalike(s):
+  fastlca  resembles  fastmcp

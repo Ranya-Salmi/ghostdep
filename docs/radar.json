@@ -1,10 +1,15 @@
 {
-  "generated_at": "2026-12-29T17:55:41Z",
+  "generated_at": "2026-12-29T23:29:16Z",
   "first_sweep": "2026-09-26T18:42:37Z",
-  "last_sweep": "2026-12-29T17:55:41Z",
-  "sweeps": 370,
-  "packages_checked": 14381,
+  "last_sweep": "2026-12-29T23:29:16Z",
+  "sweeps": 371,
+  "packages_checked": 14421,
   "lookalikes": [
+    {
+      "name": "fastlca",
+      "resembles": "fastmcp",
+      "first_seen": "2026-12-29T23:29:16Z"
+    },
     {
       "name": "mandgrid",
       "resembles": "sendgrid",
@@ -1023,11 +1028,6 @@
   ],
   "recent_sweeps": [
     {
-      "at": "2026-12-18T11:13:59Z",
-      "new": 39,
-      "lookalikes": 1
-    },
-    {
       "at": "2026-12-18T16:54:42Z",
       "new": 39,
       "lookalikes": 2
@@ -1261,6 +1261,11 @@
       "at": "2026-12-29T17:55:41Z",
       "new": 39,
       "lookalikes": 0
+    },
+    {
+      "at": "2026-12-29T23:29:16Z",
+      "new": 40,
+      "lookalikes": 1
     }
   ]
 }

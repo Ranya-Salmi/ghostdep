@@ -581,3 +581,5 @@ Checked 40 new packages — no typosquats detected.
 === 2026-12-30T11:16:34Z === 12 new of 39 in feed; no lookalikes.
 === 2026-12-30T18:41:45Z === 37 new of 37 in feed; no lookalikes.
 === 2026-12-31T00:02:04Z === 40 new of 40 in feed; no lookalikes.
+=== 2026-12-31T06:06:04Z === 40 new of 40 in feed; 1 possible lookalike(s):
+  jindai  resembles  jinja2

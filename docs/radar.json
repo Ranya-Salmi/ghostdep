@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-31T21:01:26Z",
+  "generated_at": "2027-01-01T01:52:49Z",
   "first_sweep": "2026-09-26T18:42:37Z",
-  "last_sweep": "2026-12-31T21:01:26Z",
-  "sweeps": 378,
-  "packages_checked": 14667,
+  "last_sweep": "2027-01-01T01:52:49Z",
+  "sweeps": 379,
+  "packages_checked": 14706,
   "lookalikes": [
     {
       "name": "jindai",
@@ -1033,11 +1033,6 @@
   ],
   "recent_sweeps": [
     {
-      "at": "2026-12-19T22:58:03Z",
-      "new": 38,
-      "lookalikes": 2
-    },
-    {
       "at": "2026-12-20T01:51:25Z",
       "new": 40,
       "lookalikes": 0
@@ -1270,6 +1265,11 @@
     {
       "at": "2026-12-31T21:01:26Z",
       "new": 38,
+      "lookalikes": 0
+    },
+    {
+      "at": "2027-01-01T01:52:49Z",
+      "new": 39,
       "lookalikes": 0
     }
   ]

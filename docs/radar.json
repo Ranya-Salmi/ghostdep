@@ -1,9 +1,9 @@
 {
-  "generated_at": "2027-01-02T03:23:24Z",
+  "generated_at": "2027-01-02T10:47:55Z",
   "first_sweep": "2026-09-26T18:42:37Z",
-  "last_sweep": "2027-01-02T03:23:24Z",
-  "sweeps": 383,
-  "packages_checked": 14864,
+  "last_sweep": "2027-01-02T10:47:55Z",
+  "sweeps": 384,
+  "packages_checked": 14904,
   "lookalikes": [
     {
       "name": "tabula-tui",
@@ -1038,11 +1038,6 @@
   ],
   "recent_sweeps": [
     {
-      "at": "2026-12-20T22:18:21Z",
-      "new": 40,
-      "lookalikes": 0
-    },
-    {
       "at": "2026-12-21T01:32:03Z",
       "new": 40,
       "lookalikes": 2
@@ -1274,6 +1269,11 @@
     },
     {
       "at": "2027-01-02T03:23:24Z",
+      "new": 40,
+      "lookalikes": 0
+    },
+    {
+      "at": "2027-01-02T10:47:55Z",
       "new": 40,
       "lookalikes": 0
     }
